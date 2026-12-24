@@ -201,11 +201,10 @@ function scan(img){
  let groups=[[]],zeros=0
  // Read through the last sampled pixel, even when the footer is only 44 px tall.
  const end=h-44
+ // An empty main tab puts a divider above the first row, so check there too.
  for(let y=77;y+31<=end;y+=36){
-  if(y>77){
-   let n=0;for(let x=90;x<420;x+=3)if(red(x,y+5)>=58&&red(x,y+5)<=66)n++
-   if(n>90){groups.push([]);y+=12}
-  }
+  let n=0;for(let x=90;x<420;x+=3)if(red(x,y+5)>=58&&red(x,y+5)<=66)n++
+  if(n>90){groups.push([]);y+=12}
   if(y+31>end)break
   for(let col=0;col<8;col++){
    const x=47+48*col;let min=255,max=0
@@ -266,7 +265,7 @@ function start(t,s,loaded=false,demoMode=false){
  t.forEach((v,i)=>{
   if(v.auto==null)v.auto=i===0?['∞','Inbox',''].includes(v.name):/^Tab [0-9]+$/.test(v.name)
  })
- tabs=t;sheet=s;document.documentElement.style.setProperty('--sheet',s?'url("'+s+'")':'none');current=0;past=[];future=[];selected=null;dirty=!loaded;$('find').value='';$('hello').hidden=true;$('editor').hidden=false;$('save').disabled=false;render()}
+ tabs=t;sheet=s;document.documentElement.style.setProperty('--sheet',s?'url("'+s+'")':'none');current=Math.max(0,t.findIndex(v=>v.items.length));past=[];future=[];selected=null;dirty=!loaded;$('find').value='';$('hello').hidden=true;$('editor').hidden=false;$('save').disabled=false;render()}
 function preference(id,choices,target,attribute){
  const field=$(id),key='bank-architect.'+id
  let initial=choices[0]
