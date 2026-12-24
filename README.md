@@ -2,53 +2,47 @@
 
 **[🚀 Launch Bank Architect](https://parthhay.github.io/bank-architect/)**
 
-Plan a new Old School RuneScape bank layout without moving a single item in the game.
+Plan your Old School RuneScape bank layout in your browser before you move anything in game.
 
-## Use Online
+## Getting started
 
-Open the [hosted planner](https://parthhay.github.io/bank-architect/) in your browser. No sign-in or installation is required. Your bank data stays on your device.
+Open the [planner](https://parthhay.github.io/bank-architect/) and click **Try Demo Bank** to play around with a messy sample bank, or import your own. There's nothing to install and no account to make.
 
-**Try Demo Bank** loads 128 sample items across six intentionally messy tabs. Drag the shark onto Food, switch to Insert and experiment. Undo edits or reset the demo whenever you like. No plugins are needed to try it.
+To use it offline, click **Download Offline HTML** on the welcome screen and open the saved file in your browser.
 
-## Use Offline
+## Import your bank
 
-Choose **Download Offline HTML** on the [welcome screen](https://parthhay.github.io/bank-architect/) or open [index.html](index.html) on GitHub and click **Download raw file**. Open the saved file in a desktop browser. You can now use it without an internet connection.
+You'll need two RuneLite plugins: [Bank Screenshot](https://runelite.net/plugin-hub/show/bank-screenshot) for your layout and icons, and [Bank Memory](https://runelite.net/plugin-hub/show/bank-memory) for item names and quantities. Don't change your bank between steps, or the two won't match.
 
-The HTML includes all scripts, styles, fonts and sample icons. The hosted version needs an initial page request. The planner makes no OSRS Wiki API calls or external item lookups. It has no analytics, and the page sets `connect-src 'none'`. Links to plugins and credits only open when you choose them.
+1. **Set up Bank Screenshot.** In the plugin settings, set **Display** to **Frame**, turn off **Use Resource Pack** and turn on **Copy to Clipboard**.
+2. **Take the screenshot.** Open your bank with all tabs showing and no search active, then click the plugin's screenshot button. In Bank Architect, press **Ctrl+V** to paste it.
+3. **Copy your item data.** In Bank Memory, open **Saved banks**, right-click your bank and choose **Copy item data to clipboard**. Paste it into the second field.
+4. **Click Build My Bank.** Check that the first and last items in each tab look right.
 
-## Import a real bank
+Bank Memory doesn't export in-game placeholders, so those come in without names. You can name them with **Name Placeholders**.
 
-Use **both** of these RuneLite Plugin Hub plugins for a complete import. Open the same bank for both steps. Clear searches, close tag views and avoid moving items between captures.
+If something doesn't line up, take both captures again. The planner needs the plugin's original image (488 pixels wide) with the standard brown bank theme, so regular screenshots, cropped images and other bank themes won't work.
 
-1. [Bank Screenshot](https://runelite.net/plugin-hub/show/bank-screenshot) — Set **Display** to **Frame**, turn **Use Resource Pack** off and enable **Copy to Clipboard**. Click the screenshot button in your bank. Paste into Bank Architect with **Ctrl+V** before copying anything else. You can also choose the original PNG.
-2. [Bank Memory](https://runelite.net/plugin-hub/show/bank-memory) — Open **Saved banks**, right-click the bank that matches your screenshot and choose **Copy item data to clipboard**. Paste it into the second field with **Ctrl+V**.
-3. Select **Build My Bank**. Check the first and last items in each tab. Use **Review Zeros** to label placeholders missing from the item export.
+## Plan your layout
 
-The scanner expects the original 488-pixel-wide, eight-column full-bank PNG with the standard brown background. A regular screenshot, cropped image or different theme can break alignment. If counts disagree, recapture both inputs and check the settings. Matching counts alone cannot detect every ordering difference. An image alone gives an icon-only layout. Text alone gives a flat list.
+- **Move items** by dragging them, or by clicking an item and then a slot. **Swap** trades two items, and **Insert** shifts the others over to make room.
+- **Change tabs** by dragging an item onto a tab name. You can rename and reorder tabs too, but ∞ always stays first.
+- **Save a spot** with **Bank Filler** for a blank space, or **Custom Placeholder** for an item you don't have yet.
+- **Change the look** with seven themes, two layouts and larger icons.
+- **Save your plan** before you close or refresh the page. **Save Plan** downloads it as a file, and **Open Plan** loads it again.
 
-## Customize the planner
+## Privacy
 
-Choose from seven themes in **Style**. New visitors start with **Wiki Light**. The other options are **Wiki Dark**, **Wiki Dark Brown**, **Forest**, **Plum**, **Sea Mist** and **Classic OSRS**. Your browser remembers your selection when local storage is available.
+Your bank data stays on your device. The planner has no analytics, makes no outside requests after it loads and doesn't connect to RuneLite or your game. Saved plans include your items and quantities, so keep that in mind before sharing one.
 
-Switch between **In-Game Bank** and **Item Boxes**, or use **Grid Size** for 1× or 2× icons. These settings only change the planner display. Keep the standard RuneLite bank theme when taking the screenshot.
+## Credits
 
-## Plan and save
+This is a fan project built with AI assistance. It isn't affiliated with Jagex, RuneLite or the OSRS Wiki.
 
-- Drag an item to another slot, or click two slots. **Swap** exchanges them. **Insert** shifts the items between them.
-- Drag onto a tab name to move items across tabs. Rename or reorder tabs, keeping ∞ first.
-- Use **Bank Filler** for a spacer and **Custom Placeholder** for a future item.
-- Choose **Save Plan** to download a JSON file containing the layout, quantities and cropped icons. Use **Open Plan** to resume. Save before closing or refreshing.
-
-Your bank stays in the browser. Only style and layout preferences use local storage. Keep saved plans private if you do not want to share their contents. The planner does not connect to RuneLite, operate the game or provide in-game sorting instructions.
-
-## About and credits
-
-Developed with AI assistance. Independent community project, unaffiliated with Jagex, RuneLite or the OSRS Wiki. The demo uses hand-picked items and fictional quantities, with no player bank export or screenshot.
-
-- Old School RuneScape artwork belongs to Jagex Ltd. Demo sprites and Bank filler icon sourced from [OSRSBox](https://github.com/osrsbox/osrsbox-db).
-- [RuneScape Chat ’07](https://fontstruct.com/fontstructions/show/855573) by WolfieMario, embedded unmodified from RuneLite under Creative Commons Attribution–NonCommercial–ShareAlike.
-- Wiki theme colors adapted from the [OSRS Wiki](https://oldschool.runescape.wiki/). No live dependency.
+- Old School RuneScape artwork belongs to Jagex Ltd. The demo sprites and Bank Filler icon come from [OSRSBox](https://github.com/osrsbox/osrsbox-db).
+- The Classic OSRS theme uses [RuneScape Chat ’07](https://fontstruct.com/fontstructions/show/855573) by WolfieMario, unmodified, under Creative Commons Attribution–NonCommercial–ShareAlike.
+- The wiki themes use colors based on the [OSRS Wiki](https://oldschool.runescape.wiki/).
 
 ## License
 
-The original Bank Architect code is available under the [MIT License](LICENSE). That license does not cover the third-party material embedded in `index.html`: the Old School RuneScape artwork, which belongs to Jagex Ltd, and the RuneScape Chat ’07 font, which keeps its own Creative Commons Attribution–NonCommercial–ShareAlike license. If you reuse the project, follow their terms or remove them.
+The code is available under the [MIT License](LICENSE), so you can use it however you like as long as you keep the license notice. That doesn't cover the game artwork or the font inside `index.html`. If you reuse the project, follow their terms or remove them.

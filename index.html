@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta http-equiv="x-dns-prefetch-control" content="off"><meta name="referrer" content="no-referrer"><meta name="description" content="Plan a new OSRS bank layout in your browser. Try a sample bank or import two RuneLite exports. No account required. Your bank data stays on your device."><link rel=icon href="data:,"><meta name=viewport content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta http-equiv="x-dns-prefetch-control" content="off"><meta name="referrer" content="no-referrer"><meta name="description" content="Plan your Old School RuneScape bank layout in your browser. Try the demo or import your own bank from RuneLite."><link rel=icon href="data:,"><meta name=viewport content="width=device-width,initial-scale=1">
 <title>Bank Architect · Offline OSRS Bank Planning Tool</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#121916;color:#f0eee3;font:15px/1.5 system-ui,sans-serif;--mint:#a4e1c7;--gold:#efc780;--line:#35443d}main{max-width:1100px;margin:auto;padding:22px}header,.bar,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px}.logo{display:grid;place-items:center;background:var(--gold);color:#18221e;font:bold 24px Georgia;border-radius:10px;width:44px;height:44px}h1,h2{font:normal 28px Georgia;margin:0}h2{font-size:23px}small,p{color:#b4c4bb}small{font-size:13px}.grow{flex:1}button,input,textarea,select{font:inherit;color:inherit;background:#202c26;border:1px solid #43554b;border-radius:7px;padding:8px 12px;min-width:0}button,select{cursor:pointer}button:hover,.over{border-color:var(--gold)!important;background:#364137!important}button:disabled{opacity:.4;cursor:default}.primary,.active{background:var(--mint);color:#13271f;font-weight:600}.primary:hover,.active:hover{background:#d4f8e8!important}dialog{background:#18211d;color:inherit;border:1px solid #536258;border-radius:16px;width:min(620px,96vw);padding:26px}dialog::backdrop{background:#080f0cbd;backdrop-filter:blur(5px)}label{display:block;margin:16px 0 6px;color:var(--gold)}input[type=file],textarea{width:100%}textarea{resize:vertical}#message,#error{color:var(--gold);margin:10px 0;white-space:pre-line}#desk{display:grid;grid-template-columns:212px 1fr;gap:20px}aside,section,.card{background:#1a241f;border:1px solid var(--line);border-radius:12px;padding:15px}aside{align-self:start;position:sticky;top:8px}aside button{display:flex;gap:8px;width:100%;align-items:center;margin:4px 0;text-align:left;padding:5px 7px;font-size:14px}aside span{flex:1;overflow-wrap:anywhere}aside em{font:12px monospace}i{display:block;width:40px;height:36px;flex-shrink:0;border-radius:4px;font:11px/1.15 system-ui;font-style:normal;overflow:hidden;overflow-wrap:anywhere;color:#fff;text-align:center}aside i{image-rendering:pixelated}.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;margin:14px 0;background:#302b24;padding:7px;border-radius:9px}.slot{position:relative;padding:0;display:grid;place-items:center;background:#493f34;min-height:58px;border:1px solid #53483a;border-radius:5px}.slot i{image-rendering:pixelated;justify-self:center;align-self:center}i{border-radius:0;background-repeat:no-repeat}.slot b{font:11px monospace;color:#ffdf80;position:absolute;top:2px;left:2px}.selected{outline:2px solid var(--mint);z-index:1}.zero{border-color:#e4b566}.dim{opacity:.23}.fill{font:24px/36px system-ui;color:#ff806a}.bar{margin:10px 0}.bar button{font-size:14px}.card{margin:8vh auto;max-width:640px;padding:32px}.card h2{font-size:34px}.tag{letter-spacing:2px;font-size:11px;color:var(--mint);font-weight:bold}#info{min-height:25px;color:var(--gold)}#list input{flex:1}#list .row{margin:7px 0}#list{max-height:50vh;overflow:auto}.row small{max-width:140px}#find{width:180px}button:focus-visible{outline:2px solid #f5db9f}[hidden]{display:none!important}@media(max-width:850px){#desk{grid-template-columns:1fr}aside{position:static;display:flex;flex-wrap:wrap;gap:3px}aside button{width:auto}main,section,aside{padding:8px}.slot{min-height:41px}}@media(max-width:420px){.grid{overflow-x:auto;grid-template-columns:repeat(8,minmax(42px,1fr))}}
@@ -129,21 +129,22 @@ a{color:var(--mint);text-underline-offset:3px}
 </style>
 <main><header><div class=logo>BA</div><div class=grow><h1>Bank Architect</h1><small>Offline OSRS Bank Planning Tool</small></div><label class=pref>Style<select id=theme><option value=linen>Wiki Light</option><option value=forest>Forest</option><option value=night>Wiki Dark</option><option value=browntown>Wiki Dark Brown</option><option value=plum>Plum</option><option value=mist>Sea Mist</option><option value=classic>Classic OSRS</option></select></label><button id=open>Open Plan</button><input hidden type=file id=file accept=".json"><button id=new>Import Bank</button><button class=primary id=save disabled>Save Plan</button></header>
 <div id=hello class=card><div class=hero><div>
-<div class=tag>OFFLINE · NO ACCOUNT · YOUR BANK DATA STAYS ON YOUR DEVICE</div>
-<h2>Rethink your bank before moving a single item.</h2>
-<p>Try a layout, undo a swap or save a few different plans. Your in-game bank stays exactly as you left it.</p>
+<div class=tag>FOR OLD SCHOOL RUNESCAPE</div>
+<h2>Plan your bank layout before you move anything.</h2>
+<p>Drag items around, try different tabs and save the layouts you like. Nothing changes in your actual bank.</p>
 <div class=bar><button id=demo class=primary>Try Demo Bank</button><button id=start>Import My Bank</button></div>
-<small>Explore 128 sample items across six tabs. No plugins needed for the demo. Try all seven themes in Style.</small></div>
+<small>The demo is a messy sample bank you can play around with.</small></div>
 <div id=sample aria-hidden=true></div></div>
-<div class=notice><h2>Bring your own bank</h2>
-<ol><li>Use <b><a href="https://runelite.net/plugin-hub/show/bank-screenshot" target="_blank" rel="noopener noreferrer">Bank Screenshot</a></b> in RuneLite. Paste the full-bank image here with <strong>Ctrl+V</strong>.</li>
-<li>In <b><a href="https://runelite.net/plugin-hub/show/bank-memory" target="_blank" rel="noopener noreferrer">Bank Memory</a></b>, open <b>Saved banks</b>. Right-click the bank that matches your screenshot, choose <b>Copy item data to clipboard</b>, then paste it into the second field.</li></ol>
-<small>Use these two Plugin Hub plugins for a complete import. Capture both before changing your bank.</small></div>
-<div class=notice>All processing happens in this browser. No OSRS Wiki requests, external icon lookups, analytics or logins. <a id=offline hidden href="./index.html" download="Bank-Architect.html">Download Offline HTML</a></div></div>
-<div id=demoBar hidden><strong>Demo bank</strong><small class=grow>Try dragging the shark onto the Food tab. Save a copy or start over anytime.</small><button id=resetDemo>Reset Demo</button><button id=exitDemo>Exit Demo</button></div>
+<div class=notice><h2>Import your own bank</h2>
+<p>You’ll need two RuneLite plugins. One captures your layout and icons, and the other adds item names and quantities.</p>
+<ol><li>Take a full-bank screenshot with <b><a href="https://runelite.net/plugin-hub/show/bank-screenshot" target="_blank" rel="noopener noreferrer">Bank Screenshot</a></b> and paste it here with <strong>Ctrl+V</strong>.</li>
+<li>In <b><a href="https://runelite.net/plugin-hub/show/bank-memory" target="_blank" rel="noopener noreferrer">Bank Memory</a></b>, open <b>Saved banks</b>. Right-click your bank, choose <b>Copy item data to clipboard</b> and paste that in too.</li></ol>
+<small>Do both steps before you change anything in your bank, so the two match.</small></div>
+<div class=notice>Your bank data stays on your device, and there’s no account or tracking. The planner works offline too. <a id=offline hidden href="./index.html" download="Bank-Architect.html">Download Offline HTML</a></div></div>
+<div id=demoBar hidden><strong>Demo bank</strong><small class=grow>Try moving the shark to the Food tab.</small><button id=resetDemo>Reset Demo</button><button id=exitDemo>Exit Demo</button></div>
 <div id=message role=status></div>
 <div id=editor hidden>
-<div class=bar><div id=stats class=grow></div><button id=review title="Identify or add zero-quantity placeholders">Review Zeros</button><button id=undo title="Undo the last edit (Ctrl+Z)">Undo</button><button id=redo title="Redo the last edit (Ctrl+Shift+Z)">Redo</button></div>
+<div class=bar><div id=stats class=grow></div><button id=review title="Name in-game placeholders or add missing ones">Name Placeholders</button><button id=undo title="Undo the last edit (Ctrl+Z)">Undo</button><button id=redo title="Redo the last edit (Ctrl+Shift+Z)">Redo</button></div>
 <div id=desk><aside id=tabs aria-label="Bank tabs"></aside><section>
 <div class=row><h2 id=title class=grow></h2><button id=rename>Rename Tab</button><button id=remove>Delete Empty Tab</button></div>
 <div class="bar controls"><input id=find class=grow aria-label="Search all tabs by name or item ID" placeholder="Search all tabs by name or ID" type=search>
@@ -153,33 +154,33 @@ a{color:var(--mint);text-underline-offset:3px}
 <span class=grow></span><button id=fill title="Insert a Bank filler before the selected slot or at the end">+ Bank Filler</button><button id=planItem title="Reserve a named slot for a future item">+ Custom Placeholder</button></div>
 <small id=modeHint></small>
 <details><summary>How to Organize Your Bank</summary>
-<p>Drag an item to another slot or click two slots. To move it to another tab, drag it onto the tab name or select it and use Move to Tab. Drag tabs to reorder them. The ∞ tab stays first.</p>
-<p>Bank Filler reserves an empty slot. Custom Placeholder marks a future item by name. Review Zeros lets you identify zero-quantity items missing from Bank Memory or add one manually.</p>
-<p>Save Plan downloads a JSON file with your layout and icons. Use Open Plan to continue later. Edits only affect this plan.</p></details>
+<p>Drag an item to a new slot, or click the item and then the slot. To send it to another tab, drag it onto the tab name or select it and use Move to Tab. You can drag tabs to reorder them too, but ∞ always stays first.</p>
+<p>Bank Filler adds a blank spacer. Custom Placeholder saves a spot for an item you don’t have yet. Bank Memory doesn’t export in-game placeholders, so use Name Placeholders to name them or add any that are missing.</p>
+<p>Save Plan downloads your layout as a file. Use Open Plan to pick up where you left off.</p></details>
 <div id=info></div><div class=grid id=grid data-layout=bank></div>
 <div id=actions class=bar></div></section></div></div>
 <dialog id=naming><form id=nameForm><h2 id=nameTitle></h2><label for=entry id=entryLabel></label><input required id=entry maxlength=80 autocomplete=off>
 <small id=nameHint></small><div class="bar footer"><button type=button id=cancelName>Cancel</button><button class=primary id=submitName type=submit>Save Name</button></div></form></dialog>
-<dialog id=replacePlan><h2>Replace Unsaved Plan?</h2><p>Opening another bank will discard your unsaved changes. Cancel to save your plan first.</p><div class="bar footer"><button id=keepPlan autofocus>Cancel</button><button id=discard>Replace Plan</button></div></dialog>
+<dialog id=replacePlan><h2>Replace Unsaved Plan?</h2><p>Your current plan has changes you haven’t saved. If you replace it, they’ll be lost.</p><div class="bar footer"><button id=keepPlan autofocus>Cancel</button><button id=discard>Replace Plan</button></div></dialog>
 <dialog id=plannedDialog><form id=plannedForm>
 <div id=planTag class=tag>◇ &nbsp; CUSTOM PLACEHOLDER</div><h2 id=plannedTitle>Add Custom Placeholder</h2>
-<p id=planHelp>A named space for a future upgrade. It stays separate from fillers and zero-quantity items.</p>
+<p id=planHelp>Save a spot for an item you don’t have yet.</p>
 <label for=plannedName>Item name</label><input id=plannedName required maxlength=80 placeholder="Dragon full helm" autocomplete=off>
 <label id=whereLabel for=where>Position</label><select id=where></select>
 <div class="bar footer"><button type=button id=cancelPlan>Cancel</button><button class=primary id=confirmPlan type=submit>Add Custom Placeholder</button></div></form></dialog>
 <dialog id=imp><div class=row><h2 class=grow>Import Bank</h2></div>
-<p>Use these two RuneLite plugins for a complete import. Keep the same bank open for both steps.</p><label for=png>1 &nbsp; <a href="https://runelite.net/plugin-hub/show/bank-screenshot" target="_blank" rel="noopener noreferrer">Bank Screenshot</a></label><small>Set Display to Frame, turn off Use Resource Pack and enable Copy to Clipboard. Open the full bank, clear filters and click Screenshot. Paste the image here before copying the text.</small><div class=bar><strong style="color:var(--mint)">Paste with Ctrl+V</strong><small>or choose a PNG below</small></div>
+<p>Do both steps without changing your bank in between, so the two match.</p><label for=png>1 &nbsp; <a href="https://runelite.net/plugin-hub/show/bank-screenshot" target="_blank" rel="noopener noreferrer">Bank Screenshot</a></label><small>In the plugin settings, set Display to Frame, turn off Use Resource Pack and turn on Copy to Clipboard. Then open your bank with all tabs showing and no search active, and click the screenshot button. Paste the image here before moving on to step 2.</small><div class=bar><strong style="color:var(--mint)">Paste with Ctrl+V</strong><small>or choose a PNG below</small></div>
 <input type=file id=png accept="image/png">
-<div class=bar id=shot hidden><span class=grow id=shotStatus role=status style="color:var(--mint)"></span><button id=clearShot>Remove Screenshot</button></div><small>Original 488 px wide PNG with eight columns, standard brown theme and all tabs visible. Use the full-bank export, not a window capture.</small>
-<label for=tsv>2 &nbsp; <a href="https://runelite.net/plugin-hub/show/bank-memory" target="_blank" rel="noopener noreferrer">Bank Memory</a></label><small>Open <b>Saved banks</b>, right-click the matching bank and choose <b>Copy item data to clipboard</b>. Paste below with <b>Ctrl+V</b>.</small><textarea id=paste rows=3 placeholder="Paste your Bank Memory item data here"></textarea><details><summary>Or choose a saved text file</summary><input type=file id=tsv accept=".tsv,.txt"></details><small>Keep your bank unchanged between steps. A PNG alone gives an icon-only plan. Text alone imports a flat list without tab breaks or missing zero slots.</small>
+<div class=bar id=shot hidden><span class=grow id=shotStatus role=status style="color:var(--mint)"></span><button id=clearShot>Remove Screenshot</button></div><small>This needs the plugin’s original image (488 px wide) with the standard brown bank theme. A regular screenshot won’t work.</small>
+<label for=tsv>2 &nbsp; <a href="https://runelite.net/plugin-hub/show/bank-memory" target="_blank" rel="noopener noreferrer">Bank Memory</a></label><small>Open <b>Saved banks</b>, right-click your bank and choose <b>Copy item data to clipboard</b>. Paste it below.</small><textarea id=paste rows=3 placeholder="Paste your Bank Memory item data here"></textarea><details><summary>Or choose a saved text file</summary><input type=file id=tsv accept=".tsv,.txt"></details><small>You can import just one of these. The screenshot alone gives you icons without names. The item data alone gives you a single list with no tabs or placeholders.</small>
 <div id=error role=alert></div><div class="bar footer"><button id=cancel>Cancel</button><button id=load class=primary>Build My Bank</button></div></dialog>
-<dialog id=zeros><h2>Review Zeros</h2><p>These dimmed items have zero quantity in the bank. Name them here or leave them blank for later.</p>
-<button id=ph>+ Add Zero Slot</button> <small id=zeroTarget></small>
+<dialog id=zeros><h2>Name Placeholders</h2><p>These are the empty placeholders in your bank. Name the ones you recognize and leave the rest blank.</p>
+<button id=ph>+ Add Missing Placeholder</button> <small id=zeroTarget></small>
 <div id=list></div><div class="bar footer"><button id=back>Cancel</button><button id=apply class=primary>Apply Changes</button></div></dialog>
-<details id=about><summary>About, Privacy &amp; Credits · Built with AI assistance</summary>
-<p>Bank Architect is an independent, AI-assisted planning tool. It does not log in to RuneLite, move items or send your bank anywhere. The hosted page requires an initial download from GitHub Pages. After loading, the planner makes no API requests. External links open only when clicked.</p>
-<p>Choose a theme from <b>Style</b>. Wiki Light is the default. You can also try Wiki Dark, Wiki Dark Brown, Forest, Plum, Sea Mist or Classic OSRS.</p><p>Theme and layout choices may be stored locally. Save Plan downloads a JSON file containing your items, quantities and cropped icons. Treat it as private. There is no cloud backup.</p>
-<p>Demo contents are fictional. Game art © Jagex Ltd. Sample sprites from <a href="https://github.com/osrsbox/osrsbox-db" target="_blank" rel="noopener noreferrer">OSRSBox</a>. Wiki-inspired colors are embedded. No affiliation with Jagex, RuneLite or the OSRS Wiki.</p><footer id=credit>Classic typeface · <a href="https://fontstruct.com/fontstructions/show/855573" target="_blank" rel="noopener noreferrer">RuneScape Chat ’07 by WolfieMario</a> · Creative Commons Attribution–NonCommercial–ShareAlike · Embedded unmodified from RuneLite</footer></details>
+<details id=about><summary>About, Privacy &amp; Credits</summary>
+<p>Bank Architect is a fan project built with AI assistance. It only plans layouts. It doesn’t connect to RuneLite or your game, and it never sends your bank data anywhere.</p>
+<p>Your browser remembers your theme and layout settings, but not your bank, so save your plan before you close the page. Saved plans include your items and quantities, so keep that in mind before sharing one.</p>
+<p>The demo bank is made up. Game art © Jagex Ltd. Sample sprites from <a href="https://github.com/osrsbox/osrsbox-db" target="_blank" rel="noopener noreferrer">OSRSBox</a>. Wiki theme colors are based on the OSRS Wiki. Not affiliated with Jagex, RuneLite or the OSRS Wiki.</p><footer id=credit>Classic typeface · <a href="https://fontstruct.com/fontstructions/show/855573" target="_blank" rel="noopener noreferrer">RuneScape Chat ’07 by WolfieMario</a> · Creative Commons Attribution–NonCommercial–ShareAlike · Embedded unmodified from RuneLite</footer></details>
 </main><script>
 function scan(img){
  const w=img.naturalWidth,h=img.naturalHeight
@@ -248,7 +249,7 @@ function assemble(raw,pic){
   })}]
  }
  const groups=pic.groups,fills=groups.flat().filter(x=>x.fill).length,live=groups.flat().length-pic.zeros-fills,nonzero=items.filter(x=>!x.zero&&!x.fill)
- if(items.length&&nonzero.length!==live)throw Error('The PNG shows '+live+' occupied items, '+fills+' bank fillers and '+pic.zeros+' zeros. The export has '+nonzero.length+' occupied items. Check both captures or clear the text input to continue with icons only.')
+ if(items.length&&nonzero.length!==live)throw Error('The PNG shows '+live+' occupied items, '+fills+' bank fillers and '+pic.zeros+' placeholders. The export has '+nonzero.length+' occupied items. Check both captures or clear the text input to continue with icons only.')
  let k=0
  for(let g of groups.slice(1).concat([groups[0]])){
   let t={auto:true,name:'Tab '+(tabs.length+1),items:g.map(x=>x.fill?{fill:true,name:"Bank filler"}:({icon:x.icon,zero:x.zero,...(x.zero?{qty:0}:nonzero[k++])}))}
@@ -338,8 +339,8 @@ function render(){
  tabs.forEach((v,i)=>{if(v.auto)v.name=i?'Tab '+i:'∞'})
 
  let t=tab(),items=all(),z=items.filter(x=>x.zero),q=$('find').value.trim().toLowerCase(),matches=x=>(name(x)+' '+(x.id||'')).toLowerCase().includes(q)
- $('message').textContent=dirty?'Unsaved changes · Choose Save Plan to download a local copy.':''
- $('stats').textContent=items.length+' slots  ·  '+items.filter(x=>x.planned).length+' custom  ·  '+items.filter(x=>x.fill).length+' fillers  ·  '+z.filter(x=>!x.name).length+' unnamed zeros'+(q?'  ·  '+items.filter(matches).length+' matches':'')
+ $('message').textContent=dirty?'You have unsaved changes. Use Save Plan to keep them.':''
+ $('stats').textContent=items.length+' slots  ·  '+items.filter(x=>x.planned).length+' custom  ·  '+items.filter(x=>x.fill).length+' fillers  ·  '+z.filter(x=>!x.name).length+' unnamed placeholders'+(q?'  ·  '+items.filter(matches).length+' matches':'')
  $('review').disabled=false;$('undo').disabled=!past.length;$('redo').disabled=!future.length
  $('tabs').replaceChildren()
  tabs.forEach((v,i)=>{
@@ -353,9 +354,9 @@ function render(){
   $(id).className=mode===id?'active':''
   $(id).setAttribute('aria-pressed',String(mode===id))
  }
- $('modeHint').textContent=mode==='swap'?'Swap exchanges two items. Drag or click two slots.':'Insert moves an item into the target slot and shifts its neighbors.'
+ $('modeHint').textContent=mode==='swap'?'Two items trade places.':'The item moves into the new slot and the others shift over.'
  let grid=$('grid');grid.replaceChildren()
- const hint=selected==null?'Hover for details or select an item.':describe(t.items[selected])
+ const hint=selected==null?'Select an item to see its details.':describe(t.items[selected])
  $('info').textContent=hint
  t.items.forEach((x,i)=>{
  let b=btn('',()=>{if(selected!=null&&selected!==i)return move(selected,current,i);selected=selected===i?null:i;render()},'slot'+(x.planned?' planned':'')+(x.zero?' zero':'')+(x.icon!=null?' captured':'')+(selected===i?' selected':'')+(matches(x)?'':' dim'))
@@ -365,7 +366,7 @@ function render(){
  grid.append(b)
  })
  if(!t.items.length){
- let empty=document.createElement('small');empty.style.gridColumn='1 / -1';empty.textContent='This tab is empty. Drag items onto its tab name from another tab.';grid.append(empty)
+ let empty=document.createElement('small');empty.style.gridColumn='1 / -1';empty.textContent='This tab is empty. Drag items onto its name to add them.';grid.append(empty)
 }
  let a=$('actions');a.replaceChildren()
  if(selected!=null){
@@ -421,7 +422,7 @@ $('load').onclick=async()=>{
  if(!$('imp').open||!await replaceOK())return
  start(t,pic?.sheet||'');$('imp').close()
  clearShot();$('paste').value=$('tsv').value=''
- $('message').textContent='Imported '+all().length+' slots. Check the first and last item in each tab. Choose Save Plan to keep your work.'
+ $('message').textContent='Imported '+all().length+' slots. Check that the first and last item in each tab look right, then save your plan.'
  }catch(e){$('error').textContent=e.message}finally{$('load').disabled=false}
 }
 let nameAction,namedItem
@@ -431,7 +432,7 @@ function askName(action,item){
  $('nameTitle').textContent=create?'New Tab':isItem?(item.name?'Rename Item':'Name Item'):'Rename Tab'
  $('entryLabel').textContent=isItem?'Item name':'Tab name'
  $('entry').value=create?'Tab '+tabs.length:isItem?item.name||'':tab().name
- $('nameHint').textContent=isItem?'': 'Keep the default name to follow the tab position. Custom names stay with the tab.'
+ $('nameHint').textContent=isItem?'': 'Default names like “Tab 2” update when you reorder tabs. Custom names don’t.'
  $('submitName').textContent=create?'Create Tab':'Save Name'
  $('naming').showModal();$('entry').select()
 }
@@ -457,13 +458,13 @@ let editingPlan=null,addingZero=false,zeroDraft=null,zeroAnchor=null
 function planDialog(item=null,zero=false){
  addingZero=zero
  $('planTag').textContent=zero?'BANK PLACEHOLDER':'◇ CUSTOM PLACEHOLDER'
- $('planHelp').textContent=zero?'Add a missing zero-quantity item to your plan. Leave the name blank to identify it later in Review Zeros.':'Reserve a named space for a future upgrade. This stays separate from Review Zeros.'
+ $('planHelp').textContent=zero?'Add an in-game placeholder that the import missed. You can leave the name blank and fill it in later.':'Save a spot for an item you don’t have yet.'
  $('plannedName').required=!zero
  $('plannedName').placeholder=zero?'Optional item name':'Dragon full helm'
  editingPlan=item
  $('plannedTitle').textContent=item?'Rename Custom Placeholder':'Add Custom Placeholder'
  $('confirmPlan').textContent=item?'Save Name':'Add Custom Placeholder'
- if(zero)$('plannedTitle').textContent=$('confirmPlan').textContent='Add Zero Slot'
+ if(zero)$('plannedTitle').textContent=$('confirmPlan').textContent='Add Missing Placeholder'
  $('plannedName').value=item?.name||''
  const where=$('where');where.replaceChildren()
  where.hidden=$('whereLabel').hidden=!!item
@@ -512,7 +513,7 @@ function showZeroList(added){
   row.append(icon(x),label,input);list.append(row)
   if(x===added)focus=input
  }))
- if(!count)list.textContent='No zero slots found. Add one here if the screenshot missed it.'
+ if(!count)list.textContent='No placeholders found. If the import missed one, you can add it here.'
  if(focus){focus.focus();focus.scrollIntoView({block:'nearest'})}
 }
 $('review').onclick=()=>{
